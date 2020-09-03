@@ -2,9 +2,16 @@
 
 ## General Usage
 
-[General Setup](https://github.com/datlass/fabrik-ik-motor6d/wiki/General-EZ-Fabrik-Usage)
+[General Setup to EZ Fabrik](https://github.com/datlass/fabrik-ik-motor6d/wiki/General-EZ-Fabrik-Usage)
 
 ## The Constraint System
 
-1. 
+[Introduction to the Constraint System](https://github.com/datlass/fabrik-ik-motor6d/wiki/The-Constraint-System)
 
+### Constraint Types
+
+1. [Rigid Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/Rigid-Constraint-Parameters)
+
+1. [Hinge Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/Hinge-Constraint-Object)
+
+1. [Ball Socket Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/The-Ball-Socket-Constraint-Object)
