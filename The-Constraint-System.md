@@ -9,7 +9,7 @@ Streamable link: https://streamable.com/rsduh8
 
 The general script-based usage of the constraint system objects can be seen before:
 
-1. To use em import like below:
+1. To use them import the constraint objects in the ConstraintTypes folder like below:
 
 ```lua
 -------------------Import all the Constraints Types-----------------
@@ -43,13 +43,13 @@ local lLegPart = lowerBody.Constraints.LowerLegConstraint
 local lLegHinge = HingeConstraint.new(lLegPart,90,120)
 ```
 
-3. Then shove em in a table according to which limb the constraint was made for:
+3. Then put the objects in a table according to which limb the constraint was made for:
 
 ```lua
 local limbConstraintTable = {upperLegBallSocketConstraint,lKneeHinge,lLegHinge}
 ```
 
-4. Then shove that table into the iterate function as an optional 3rd parameter
+4. Then put that table into the iterate function as an optional 3rd parameter
 
 ```lua
 leftLegChain:Iterate(0.1,goalPosition,limbConstraintTable)
