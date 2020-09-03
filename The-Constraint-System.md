@@ -1,4 +1,10 @@
-Now EZ Fabrik comes with constraints in the form of objects
+Now EZ Fabrik comes with constraints in the form of objects which can be easily manipulated. These objects can be easily manipulated as it uses a Roblox part's with welds to set the axis of the constraints. 
+
+An example can be seen in the gif below of the Rigid Constraint where the upper leg is pointing in the direction of the orange wedge part that is WeldConstrainted onto the hip allowing for constant pointing in a direction:
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/atAr0ka"  ><a href="//imgur.com/a/atAr0ka">Rigid Constraint to a Part&#39;s axis</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+The general script-based usage of the constraint system objects can be seen before:
 
 1. To use em import like below:
 
