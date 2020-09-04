@@ -1,9 +1,15 @@
-Currently, the LimbChain Object has an optional 2nd parameter that will include the last limb of the limb chain which by default is the feet.
+Currently, the LimbChain Object has an optional 2nd parameter that is a bool value that will include the last limb of the limb chain which by default is the feet.
 
 ![Feet Position to Joint C0](https://i.imgur.com/rJz92Cl.png)
 
 ```lua
+--Parameters
 LimbChain.new(Motor6DTable,IncludeAppendage)
+
+--Example usage
+--Store the motor6d in table
+local motorTable = {lHipToLegMotor,lUpToKneeMotor,lJKneeToLowMotor,lLowToFeetMotor}
+local leftLegChain = LimbChain.new(motorTable,true)
 ```
 
 Moreover, it's also a good idea to make the feet rigid and not move like a normal limb or else it will display weird behavior. This can be done by adding a rigid constraint into the limb Constraint table
