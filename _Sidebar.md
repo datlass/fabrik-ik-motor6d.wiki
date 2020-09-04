@@ -18,6 +18,5 @@
 
 ## Experimental Feet to Floor Alignment System
 
-
-
+[How It Works](https://github.com/datlass/fabrik-ik-motor6d/wiki/Experimental-Feet-To-Floor-Alignment-System)
 
