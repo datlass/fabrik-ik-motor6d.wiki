@@ -1,3 +1,3 @@
-Welcome to the fabrik-ik-motor6d wiki!
+Welcome to the fabrik-ik-motor6d or EZ Fabrik wiki! or 
 
-Check out the sidebar on the right to navigate the wiki! or look below.
+Check out the sidebar on the right to navigate the wiki!
