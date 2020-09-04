@@ -10,9 +10,9 @@
 
 ### Constraint Types
 
-1. [Rigid Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/Rigid-Constraint-Parameters)
+1. [Rigid Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/The-Rigid-Constraint-Object)
 
-1. [Hinge Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/Hinge-Constraint-Object)
+1. [Hinge Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/The-Hinge-Constraint-Object)
 
 1. [Ball Socket Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/The-Ball-Socket-Constraint-Object)
 
