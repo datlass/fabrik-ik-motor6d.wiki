@@ -18,3 +18,8 @@ Check out the sidebar on the right to navigate the wiki! or look below.
 1. [Hinge Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/Hinge-Constraint-Object)
 
 1. [Ball Socket Constraint](https://github.com/datlass/fabrik-ik-motor6d/wiki/The-Ball-Socket-Constraint-Object)
+
+## Experimental Feet to Floor Alignment System
+
+[How It Works](https://github.com/datlass/fabrik-ik-motor6d/wiki/Experimental-Feet-To-Floor-Alignment-System)
+
