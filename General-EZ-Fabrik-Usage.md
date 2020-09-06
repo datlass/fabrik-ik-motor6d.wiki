@@ -1,6 +1,6 @@
 General EZ Fabrik IK Usage:
 
-1. Download the latest release (v0.5) and open the place file MechTest.rbxlx
+1. Download the latest release and open the place file MechTest.rbxlx
 
 1. Transfer the source in the ReplicatedStorage from that place to your own project's ReplicatedStorage. 
 Only the IKAnimation and ObjectFolder is needed. Change the requirement in the LimbChain module to match the placement of the Fabrik Module if needed.
@@ -50,7 +50,7 @@ local leftLegChain = LimbChain.new(motorTable)
 --Exceeds the tolerance level then it will iterate
 --If not then Forwards and Backwards will not occur
 --The function will just measure the distance and not iterate
- LimbChain:Iterate(tolerance,targetPosition)
+ leftLegChain:IterateOnce(targetPosition,tolerance)
 ```
 
 ```lua
@@ -62,7 +62,7 @@ RunService.Heartbeat:Connect(function()
     --The Goal position
     local goalPosition = workspace.LTarget.Position
 
-    leftLegChain:Iterate(0.1,goalPosition)
+    leftLegChain:IterateOnce(goalPosition,0.1)
     leftLegChain:UpdateMotors()
 
 end)
@@ -104,7 +104,7 @@ RunService.Heartbeat:Connect(function()
     --The Goal position
     local goalPosition = workspace.LTarget.Position
 
-    leftLegChain:Iterate(0.1,goalPosition)
+    leftLegChain:IterateOnce(goalPosition,0.1)
     leftLegChain:UpdateMotors()
 
 end)
