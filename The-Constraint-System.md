@@ -49,10 +49,11 @@ local lLegHinge = HingeConstraint.new(lLegPart,90,120)
 local limbConstraintTable = {upperLegBallSocketConstraint,lKneeHinge,lLegHinge}
 ```
 
-4. Then put that table into the iterate function as an optional 3rd parameter
+4. Then put that table into SetConstraints function to store the constraints
 
 ```lua
-leftLegChain:Iterate(0.1,goalPosition,limbConstraintTable)
+leftLegChain:IterateOnce(goalPosition,0.1)
+leftLegChain:SetConstraints(limbConstraintTable)
 ```
 
 From the previous tutorial, the full script is now like this:
@@ -110,6 +111,9 @@ local lLegPart = lowerBody.Constraints.LowerLegConstraint
 local lLegHinge = HingeConstraint.new(lLegPart,90,120)
 local limbConstraintTable = {upperLegBallSocketConstraint,lKneeHinge,lLegHinge}
 
+--Set the constraints
+leftLegChain:SetConstraints(limbConstraintTable)
+
 --Test
 
 --[[
@@ -120,7 +124,7 @@ RunService.Heartbeat:Connect(function()
     --The Goal position
     local goalPosition = workspace.LTarget.Position
 
-    leftLegChain:Iterate(0.1,goalPosition,limbConstraintTable)
+    leftLegChain:IterateOnce(goalPosition,0.1)
     leftLegChain:UpdateMotors()
 
 end)
